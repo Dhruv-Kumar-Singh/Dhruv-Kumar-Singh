@@ -40,10 +40,12 @@
   <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/streak.svg" alt="GitHub Streak" width="100%" />
 </p>
 
+<!---
 ### 🔥 Contribution Activity
 <p align="center">
   <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/activity-graph.svg" alt="Contribution Activity Graph" width="100%" />
 </p>
+--->
 
 ### 🏆 GitHub Trophies
 <p align="center">
