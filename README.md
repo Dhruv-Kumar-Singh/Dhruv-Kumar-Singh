@@ -83,7 +83,7 @@
     <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/pin-AgentVerse.svg" alt="AgentVerse" />
   </a>
 </p>
-<sub>Auto-synced active repositories: 2026-11-30 07:38 UTC</sub>
+<sub>Auto-synced active repositories: 2026-11-30 17:33 UTC</sub>
 <!--PROJECTS:END-->
 
 ---
@@ -91,24 +91,13 @@
 <!--OSS:START-->
 #### 🤝 Projects I've contributed to
 
-<p align="center">
-  <a href="https://github.com/ipsitapp8/OJT"><img alt="ipsitapp8/OJT" src="https://img.shields.io/github/stars/ipsitapp8/OJT?style=for-the-badge&logo=github&label=ipsitapp8/OJT&color=00ff41&labelColor=0d1117" /></a>
-  <a href="https://github.com/sktime/sktime"><img alt="sktime/sktime" src="https://img.shields.io/github/stars/sktime/sktime?style=for-the-badge&logo=github&label=sktime/sktime&color=00ff41&labelColor=0d1117" /></a>
-  <a href="https://github.com/kubernetes-sigs/headlamp"><img alt="kubernetes-sigs/headlamp" src="https://img.shields.io/github/stars/kubernetes-sigs/headlamp?style=for-the-badge&logo=github&label=kubernetes--sigs/headlamp&color=00ff41&labelColor=0d1117" /></a>
-</p>
-
-#### ✅ Recently merged pull requests (6 merged in total)
+#### ✅ Recently merged pull requests (0 merged in total)
 
 | Project | Pull request | Merged |
 |---|---|---|
-| [sktime/sktime](https://github.com/sktime/sktime) | [#11731 [BUG] Fix TheilU2 confusing broadcast error when len(y_train) < sp](https://github.com/sktime/sktime/pull/11731) | 2026-11-08 |
-| [sktime/sktime](https://github.com/sktime/sktime) | [#11690 [BUG] Fix imputer._init_ method in "forecaster" equality check](https://github.com/sktime/sktime/pull/11690) | 2026-11-06 |
-| [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) | [#5616 frontend : Resource Map: NodeGlance preview clipped/hidden behind n...](https://github.com/kubernetes-sigs/headlamp/pull/5616) | 2026-05-15 |
-| [ipsitapp8/OJT](https://github.com/ipsitapp8/OJT) | [#3 Added requirements.txt](https://github.com/ipsitapp8/OJT/pull/3) | 2025-12-04 |
-| [ipsitapp8/OJT](https://github.com/ipsitapp8/OJT) | [#2 Added all the files of the updated project](https://github.com/ipsitapp8/OJT/pull/2) | 2025-12-04 |
-| [ipsitapp8/OJT](https://github.com/ipsitapp8/OJT) | [#1 Deleted all the old files that were added previously added](https://github.com/ipsitapp8/OJT/pull/1) | 2025-12-04 |
+| _Nothing yet, first PR coming soon_ | | |
 
-<sub>Auto-updated 2026-11-30 07:38 UTC</sub>
+<sub>Auto-updated 2026-11-30 17:33 UTC</sub>
 <!--OSS:END-->
 
 ---
