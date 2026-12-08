@@ -136,7 +136,7 @@
 
   <text x="400" y="130" text-anchor="middle"
     font-family="'Courier New',monospace"
-    font-size="13" fill="#00cc33" letter-spacing="5">· AI/ML · OPEN-SOURCE CONTRIBUTOR · SYSTEM DESIGN · FULL STACK</text>
+    font-size="13" fill="#00cc33" letter-spacing="5">· AI/ML · OPEN-SOURCE · SYSTEM DESIGN · FULL STACK</text>
 
   <line x1="255" y1="25"  x2="545" y2="25"  stroke="#00ff41" stroke-width="1" opacity="0.5"/>
   <line x1="255" y1="175" x2="545" y2="175" stroke="#00ff41" stroke-width="1" opacity="0.5"/>
