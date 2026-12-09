@@ -11,7 +11,7 @@
 
 ## 📌 About Me
 - Full-Stack Development: Proficient in building end-to-end web applications using React, Node.js, Express, and Go, with a strong foundation in HTML, CSS, and JavaScript 🌐.
-- Data Science & ML: Experienced in data manipulation and predictive modeling using Python, NumPy, Pandas, and Scikit-Learn, complemented by data visualization in Matplotlib and Seaborn 📊.
+- Data Science & ML: Experienced in data manipulation and predictive modeling using Python, NumPy, Pandas, and Scikit-Learn, complemented by data visualization in Matplotlib and Seaborn. Consistently contributing to ML orgs📊.
 - Database Management: Skilled in designing and managing structured and unstructured data using SQL and MongoDB 💾.
 - Software Engineering: Solid understanding of core programming principles in Java and Python to build scalable, efficient, and maintainable software solutions ⚙️.
 
