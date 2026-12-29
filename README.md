@@ -28,31 +28,6 @@
   </a>
 </p>
 
----
-
-## 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/stats-card.svg" alt="GitHub Stats" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/streak.svg" alt="GitHub Streak" width="100%" />
-</p>
-
-<!---
-### 🔥 Contribution Activity
-For future reference
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/activity-graph.svg" alt="Contribution Activity Graph" width="100%" />
-</p>
---->
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhruv-Kumar-Singh/Dhruv-Kumar-Singh/main/assets/trophies.svg" alt="GitHub Trophies" width="100%" />
-</p>
-
 
 ---
 
